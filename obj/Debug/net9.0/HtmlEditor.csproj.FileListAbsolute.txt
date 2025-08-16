@@ -12,3 +12,4 @@
 /Users/gustavodimartino/HtmlEditor/obj/Debug/net9.0/HtmlEditor.pdb
 /Users/gustavodimartino/HtmlEditor/obj/Debug/net9.0/HtmlEditor.genruntimeconfig.cache
 /Users/gustavodimartino/HtmlEditor/obj/Debug/net9.0/ref/HtmlEditor.dll
+/Users/gustavodimartino/HtmlEditor/obj/Debug/net9.0/HtmlEditor.sourcelink.json
