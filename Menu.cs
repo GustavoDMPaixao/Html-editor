@@ -42,6 +42,11 @@ namespace HtmlEditor
                 
                HorizontalLines();
         }
+
+        public static void WriteOptions()
+        {
+            
+        }
     }
 }
 
