@@ -28,7 +28,7 @@ namespace HtmlEditor
             {
                 if (strong.IsMatch(words[i]))
                 {
-                    Console.ForegroundColor = ConsoleColor.Blue;
+                    Console.ForegroundColor = ConsoleColor.Black;
                     Console.Write(
                         words[i].Substring(
                             words[i].IndexOf('>') + 1,
