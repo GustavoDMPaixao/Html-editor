@@ -30,6 +30,8 @@ namespace HtmlEditor
             Console.WriteLine("--------------------------------");
             Console.WriteLine(" Would you like to save the changes?");
             
+            Viewer.Show(file.ToString());
+            
         }
     }
 }
